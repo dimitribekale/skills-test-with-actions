@@ -1,0 +1,10 @@
+Hi To make your default Terminal on MacBook more appealing, you can customize its appearance using profiles, themes, fonts, and prompt enhancements. Here’s how to do it effectively and with style:
+Change Terminal Themes and Colors
+	•	Open Terminal and go to  Terminal > Settings  (or  Preferences  in older versions).
+	•	Click on the Profiles tab to see built-in options like “Pro,” “Homebrew,” or “Ocean.” Select one and click “Default” to use it by default.
+	•	For more advanced customization, you can import third-party themes (for example, from the “macos-terminal-themes” GitHub repo). Download a  .terminal  theme file, double-click it, and set it as default.
+Customize Fonts and Cursors
+	•	In the Profiles section, adjust the font (try one of the Powerline or Nerd Fonts for extra icons).
+	•	You can change cursor shape and color, as well as text and background color schemes for further personalization.
+Advanced Customization: Zsh, Oh My Zsh, and Powerline
+	•	Switch to the  zsh  shell (it’s the macOS default). For a beautiful and functional prompt, install Oh My Zsh using:
