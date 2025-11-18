@@ -1,0 +1,1 @@
+C:\Users\dimbe\OneDrive\Desktop\AI4SE\GitHub-Projects\rust-programming\calculator\rust_lessons\target\debug\rust_lessons.exe: C:\Users\dimbe\OneDrive\Desktop\AI4SE\GitHub-Projects\rust-programming\calculator\rust_lessons\src\main.rs
